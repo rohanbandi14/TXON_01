@@ -1,0 +1,13 @@
+
+Artificial Intelligence is transforming the healthcare industry by helping doctors
+identify diseases earlier, analyze medical images, and improve patient care.
+Machine learning algorithms can examine large amounts of medical data and identify
+patterns that may be difficult for humans to notice.
+
+AI-powered systems are also being used to predict patient risks, assist in drug
+discovery, and automate administrative tasks. However, healthcare AI must be
+developed responsibly because patient privacy, data accuracy, and algorithmic bias
+are important concerns.
+
+Experts believe that AI will not replace doctors but will act as a supporting tool
+that helps medical professionals make better-informed decisions.
